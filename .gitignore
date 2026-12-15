@@ -1,0 +1,44 @@
+
+# =========================
+# PYTHON / DJANGO
+# =========================
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Django database
+db.sqlite3
+
+# =========================
+# ENVIRONMENT / SECRETS
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# REACT / NODE
+# =========================
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OPERATING SYSTEM
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
